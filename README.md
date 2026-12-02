@@ -1,3 +1,8 @@
+# Moved
+
+This rebuild is now version 2 of [games-for-dad](https://github.com/monteslu/games-for-dad), with its full history
+merged there. Releases from 2.0.0 on are published from that repository. This repository is archived.
+
 # Games for Dad 2
 
 [![CI](https://github.com/monteslu/games-for-dad2/actions/workflows/ci.yml/badge.svg)](https://github.com/monteslu/games-for-dad2/actions/workflows/ci.yml)
